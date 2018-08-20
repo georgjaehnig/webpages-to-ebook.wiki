@@ -62,3 +62,19 @@ Example:
         replace: 'boo'
 
 List of [regexes](https://en.wikipedia.org/wiki/Regular_expression) that shall be applied to the downloaded data. Element names can be `content`, `title`, `url`.
+
+##### content
+
+    content:
+    - raw: '<h1>First section</h1>'
+    - http://example.com/1
+    - http://example.com/2
+    - raw: '<h1>Second section</h1>'
+    - http://example.com/3
+
+Array of data to downloaded or used with in the EPUB.
+
+Can be
+
+- a string, then it is assumed to be a URL to download.
+- an object, then the content of `raw:` is written to the EPUB.
