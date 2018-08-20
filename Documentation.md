@@ -1,8 +1,8 @@
 ## Definition files
-
 ### Usage
-With a definition file, you set up your ebook. You can use multiple definition files on one call, e.g.
+
+A definition file contains the setup of an ebook. Use one ore more of them, the latter overrides the former:
 
     node index.js definitions/1.yml definitions/2.yml ...
 
-The settings of the latter override the former ones.
+Note: `definitions/defaults.yml` is always included (first).
