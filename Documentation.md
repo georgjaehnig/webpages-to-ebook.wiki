@@ -35,3 +35,30 @@ An object creating the EPUB metadata. This will create:
     <dc:title>My favourite blog</dc:title>
     <dc:creator>My nice author</dc:creator>
     <dc:language>en-US</dc:language>
+
+##### tags
+
+Example:
+
+    tags:
+      title: h2
+
+Which HTML tag shall be used for the titles of the downloaded data. Defaults to `h1`.
+
+Use `h2` if you add raw HTML section titles with `<h1>` (see below).
+
+##### modify
+
+Example:
+
+    modify:
+      content:
+      - search: 'foo'
+        flags: mg
+        replace: 'bar'
+      title:
+      - search: 'baz'
+        flags: g
+        replace: 'boo'
+
+List of [regexes](https://en.wikipedia.org/wiki/Regular_expression) that shall be applied to the downloaded data. Element names can be `content`, `title`, `url`.
