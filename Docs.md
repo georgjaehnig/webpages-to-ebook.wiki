@@ -72,7 +72,7 @@ List of [regexes](https://en.wikipedia.org/wiki/Regular_expression) that shall b
     - raw: '<h1>Second section</h1>'
     - http://example.com/3
 
-Array of data to downloaded or used with in the EPUB.
+Array of data to be downloaded or used with in the EPUB.
 
 Can be
 
